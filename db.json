@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "test@test.com",
+      "password": "$2b$10$4O0VBLSxQ1YRkXlR8j.F0.cO/6IV5X7iULDU87tgpXwrnGJYN.Po6"
+    },
+    {
+      "id": 2,
+      "email": "user2@test.com",
+      "password": "$2b$10$/gxHrkpkuT30CczZQzgHe.FtX9p8F.R0R0eUYo5VDtUFD/x9ndbEy"
+    }
+  ]
+}
